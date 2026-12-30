@@ -1,0 +1,16 @@
+{
+  "name": "may-co-biet-viet-khong",
+  "displayName": "Maycobietvietkhong",
+  "version": "1.0.0",
+  "description": "Bộ quy tắc thép chống văn phong AI (WP:AISIGNS + Strunk Elements of Style + chuẩn học thuật tiếng Việt): viết sắc gọn, cụ thể, tự nhiên như người thật cho mọi tiểu luận, báo cáo, kịch bản thuyết trình và tài liệu.",
+  "author": "trungngthin-sys",
+  "license": "MIT",
+  "repository": "https://github.com/trungngthin-sys/Maycobietvietkhong",
+  "homepage": "https://github.com/trungngthin-sys/Maycobietvietkhong",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Viết đoạn phân tích học thuật này theo chuẩn Maycobietvietkhong, tuyệt đối không dính mùi AI",
+    "Biên tập và gọt sạch toàn bộ lỗi AI slop, ngoặc đơn thừa, từ sáo rỗng trong văn bản sau",
+    "Chuyển nội dung báo cáo này thành kịch bản nói tự nhiên, có so sánh thực tế"
+  ]
+}
