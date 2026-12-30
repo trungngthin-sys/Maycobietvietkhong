@@ -27,6 +27,8 @@ It synthesizes 39 diagnostic patterns from [Wikipedia:Signs of AI writing](https
 npx skills add trungngthin-sys/Maycobietvietkhong
 ```
 
+Using a browser chat such as Gemini, ChatGPT, or Claude? Copy [`skills/Maycobietvietkhong/SKILL.md`](skills/Maycobietvietkhong/SKILL.md) into your Gem instructions, Custom Instructions, or Project instructions and attach both files in `skills/Maycobietvietkhong/references/`.
+
 ---
 
 ## Tại sao nên dùng Maycobietvietkhong
@@ -50,6 +52,13 @@ npx skills add trungngthin-sys/Maycobietvietkhong
 - **Codex:** Chép thư mục `skills/Maycobietvietkhong/` vào `~/.codex/skills/Maycobietvietkhong/`.
 - **Gemini CLI:** Chép thư mục `skills/Maycobietvietkhong/` vào `~/.gemini/skills/Maycobietvietkhong/`.
 - **Cursor:** Chép thư mục `skills/Maycobietvietkhong/` vào `.cursor/skills/Maycobietvietkhong/` trong dự án hoặc dùng nội dung `SKILL.md` làm rule viết văn.
+
+### Dùng trên bản web (Gemini, ChatGPT, Claude)
+
+Các trình duyệt webchat không chạy lệnh `npx skills add`, nhưng vẫn áp dụng được đầy đủ bộ quy tắc theo hai cách sau:
+
+- **Cố định cho nhiều bài:** Mở [skills/Maycobietvietkhong/SKILL.md](skills/Maycobietvietkhong/SKILL.md), sao chép nội dung rồi dán vào hướng dẫn nền của từng nền tảng. Trên **Gemini**, tạo một **Gem**, dán `SKILL.md` vào ô hướng dẫn và tải thêm 2 tệp trong `skills/Maycobietvietkhong/references/` vào phần kiến thức đính kèm. Trên **ChatGPT**, dán `SKILL.md` vào **Custom Instructions**, hoặc tạo **Project** / **Custom GPT** rồi tải cả `SKILL.md` lẫn 2 tệp tham chiếu lên. Trên **Claude**, tạo một **Project**, dán `SKILL.md` vào phần hướng dẫn dự án và tải 2 tệp tham chiếu vào mục kiến thức dự án.
+- **Dùng nhanh cho một lần viết:** Bấm nút **Code** → **Download ZIP** ở đầu trang GitHub để tải kho mã nguồn về, kéo thả `SKILL.md` cùng 2 tệp trong `references/` vào khung chat rồi nhắn: *"Đọc kỹ tệp `SKILL.md` và tuân thủ toàn bộ quy tắc trong đó để viết/sửa nội dung sau."*
 
 ## 10 điều luật thép
 
